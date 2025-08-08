@@ -1,0 +1,125 @@
+.hero {
+    height: 60vh;
+    min-height: 350px;
+    background: linear-gradient(180deg, #d098d4, #e1ffea22 60%);
+    display: flex;
+    flex-wrap: wrap;
+}
+.hero-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    padding-left: 120px;
+    line-height: 1.1;
+}
+.hero-left h2 {
+    color: #090909;
+    font-size: 26px;
+    font-weight: 600;
+}
+.hero-left p {
+    color: #171717;
+    font-size: 80px;
+    font-weight: 700;
+}
+.hero-hand-icon {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.hero-hand-icon img {
+    width: 55px;
+}
+.hero-latest-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 310px;
+    height: 70px;
+    border-radius: 75px;
+    margin-top: 30px;
+    background: #ff4141;
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.hero-latest-btn:hover {
+    background: #e13a3a;
+}
+.hero-right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Responsive styles */
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        height: auto;
+        min-height: 0;
+    }
+    .hero-left {
+        padding-left: 30px;
+        padding-top: 40px;
+    }
+    .hero-left p {
+        font-size: 40px;
+    }
+    .hero-latest-btn {
+        width: 200px;
+        height: 50px;
+        font-size: 16px;
+    }
+    .hero-hand-icon img {
+        width: 35px;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-left {
+        padding-left: 10px;
+        padding-top: 20px;
+    }
+    .hero-left h2 {
+        font-size: 18px;
+    }
+    .hero-left p {
+        font-size: 28px;
+    }
+    .hero-latest-btn {
+        width: 140px;
+        height: 40px;
+        font-size: 12px;
+    }
+    .hero-hand-icon img {
+        width: 25px;
+    }
+}
+
+@media (max-width: 400px) {
+    .hero-left {
+        padding-left: 5px;
+        padding-top: 10px;
+    }
+    .hero-left h2 {
+        font-size: 14px;
+    }
+    .hero-left p {
+        font-size: 18px;
+    }
+    .hero-latest-btn {
+        width: 100px;
+        height: 30px;
+        font-size: 10px;
+    }
+    .hero-hand-icon img {
+        width: 18px;
+    }
+}
